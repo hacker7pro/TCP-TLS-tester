@@ -8,41 +8,13 @@
 
 ---
 
-## 📂 Toolkit Overview / கருவித்தொகுப்பு மேலோட்டம்
-
-This toolkit contains **4 Python scripts** that test TLS-layer behaviors of WAFs and ADFS (Active Directory Federation Services) servers.  
-இந்தத் தொகுப்பில் **4 Python ஸ்கிரிப்ட்கள்** உள்ளன — இவை WAF மற்றும் ADFS சர்வர்களின் **TLS அடுக்கு (TLS layer) நடத்தையை** சோதிக்கின்றன.
-
-| # | Script | Purpose (EN) | நோக்கம் (தமிழ்) |
-|---|--------|--------------|------------------|
-| 1 | `alpn_tester_v2.py` | Test ALPN token parsing in TLS ClientHello | TLS ClientHello-ல் ALPN token parsing-ஐ சோதிக்கும் |
-| 2 | `cipher_advanced_tester.py` | Test cipher suite attacks (NULL, weak, flooding) | Cipher suite தாக்குதல்களை சோதிக்கும் |
-| 3 | `ja3_alpn_confusion.py` | Spoof Chrome JA3 + ALPN/HTTP protocol confusion | Chrome JA3 spoof + ALPN/HTTP protocol confusion |
-| 4 | `session_id_tester.py` | Test oversized/malformed TLS Session IDs | மிகைப்படுத்தப்பட்ட/தவறான TLS Session ID-களை சோதிக்கும் |
-
----
-
-## ⚙️ Common Prerequisites / பொதுவான முன்தேவைகள்
-
-### Both languages — English:
-- **Python 3.7+**
-- **Linux/macOS** recommended (raw socket access)
-- `sudo` / root privileges (needed to craft raw TLS packets on some systems)
-- Script 3 requires `curl_cffi`:
-  ```bash
-  pip install curl_cffi
-  ```
-
-### தமிழ்:
-- **Python 3.7 அல்லது அதற்கு மேல்**
-- **Linux/macOS** பரிந்துரைக்கப்படுகிறது (raw socket access-க்கு)
-- `sudo` / root அனுமதி தேவை (சில கணினிகளில் raw TLS packet அனுப்ப)
-- 3-வது ஸ்கிரிப்டுக்கு `curl_cffi` தேவை:
-  ```bash
-  pip install curl_cffi
-  ```
-
----
+🗂️ Table of Contents / உள்ளடக்கம்
+text
+alpn_tester_v2.py
+cipher_advanced_tester.py
+ja3_alpn_confusion.py
+session_id_tester.py
+Common Concepts / பொதுவான கருத்துக்கள்
 
 ## 1️⃣ `alpn_tester_v2.py` — ALPN Tester v2
 
